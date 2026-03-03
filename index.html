@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freelance Web Developer | Crafting Digital Experiences</title>
+    <meta name="description"
+        content="Portfolio of a freelance web developer specializing in rich, interactive, and modern web applications.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Freelance <span>Web Dev</span></a>
+            <ul class="nav-links">
+
+                <li><a href="#services">Services</a></li>
+
+                <li><a href="#contact" class="btn-primary btn-small">Let's Talk</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Keyboard Scrollytelling Hero -->
+    <section id="keyboard-story" class="keyboard-story">
+        <div class="sticky-container">
+            <!-- Loading Overlay -->
+            <div id="story-loading">
+                <div class="spinner"></div>
+                <p id="loading-progress">Loading sequence... 0%</p>
+            </div>
+
+            <canvas id="scroll-canvas"></canvas>
+
+
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-header reveal-up">
+            <h2>My <span class="highlight-text">Expertise</span></h2>
+            <p>Comprehensive solutions to elevate your online presence.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card reveal-up">
+                <div class="service-icon">💻</div>
+                <h3>Web Development</h3>
+                <p>Fast, responsive, and accessible websites built from top to bottom with optimized, clean code.</p>
+            </div>
+            <div class="service-card reveal-up delay-1">
+                <div class="service-icon">🎨</div>
+                <h3>UI/UX Design</h3>
+                <p>Beautiful, intuitive interfaces crafted to engage users and provide a seamless digital journey.</p>
+            </div>
+            <div class="service-card reveal-up delay-2">
+                <div class="service-icon">⚡</div>
+                <h3>Performance SEO</h3>
+                <p>Technical SEO and performance optimizations to make sure your website ranks and loads instantly.</p>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container reveal-up">
+            <div class="contact-info">
+                <h2>Ready to start a project?</h2>
+                <p>Let's work together to build something great. Reach out and I'll get back to you within 24 hours.</p>
+                <div class="contact-details">
+                    <p><strong>Email:</strong> <a href="mailto:samueljacob637@gmail.com">samueljacob637@gmail.com</a>
+                    </p>
+                    <p><strong>Location:</strong> Remote / Global</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <a href="#home" class="footer-logo">Freelance <span>Web Dev</span></a>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Freelance Web Dev. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>

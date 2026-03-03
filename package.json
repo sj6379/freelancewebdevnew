@@ -1,0 +1,15 @@
+{
+  "name": "freelance-web-developer-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Single-page portfolio site for a freelance web developer.",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "freelance",
+    "web-developer",
+    "static-site"
+  ]
+}
